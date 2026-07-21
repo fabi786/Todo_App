@@ -129,8 +129,6 @@ http://localhost:5173
 - GitHub: https://github.com/fabi786
 - Portfolio: https://myportfolio-fabiha.netlify.app/
 
----
 
-## ⭐ Support
 
-If you like this project, consider giving it a **⭐ Star** on GitHub.
+
