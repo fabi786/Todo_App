@@ -1,4 +1,4 @@
-# ✨ Todo Manager
+#  Todo Manager
 
 A modern and responsive **Todo Manager** built with **React.js** that helps users organize their daily tasks efficiently.
 
@@ -16,22 +16,22 @@ https://github.com/fabi786/Todo_App
 
 ---
 
-## ✨ Features
+##  Features
 
-- ➕ Add new tasks
-- ✏️ Edit existing tasks
-- 🗑️ Delete tasks
-- 🔼 Increase task priority
-- 🔽 Decrease task priority
-- 🟡 Priority management (Low, Medium & High)
-- 💾 Persistent storage using Local Storage
-- ⚡ Real-time UI updates
-- 📱 Responsive design
-- 🎨 Clean and modern user interface
+-  Add new tasks
+-  Edit existing tasks
+-  Delete tasks
+-  Increase task priority
+-  Decrease task priority
+-  Priority management (Low, Medium & High)
+-  Persistent storage using Local Storage
+-  Real-time UI updates
+-  Responsive design
+-  Clean and modern user interface
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 - **React.js** – Building reusable UI components
 - **JavaScript (ES6+)** – Application logic
@@ -41,7 +41,7 @@ https://github.com/fabi786/Todo_App
 
 ---
 
-## 📂 Project Structure
+##  Project Structure
 
 ```text
 Todo_App/
@@ -64,7 +64,7 @@ Todo_App/
 
 ---
 
-## ⚙️ Getting Started
+##  Getting Started
 
 ### 1. Clone the repository
 
@@ -112,17 +112,17 @@ http://localhost:5173
 
 ---
 
-## 🚀 Future Improvements
+##  Future Improvements
 
-- 🔍 Search tasks
-- 📅 Due dates
-- 🏷️ Task categories
-- 🌙 Dark / Light mode
-- 📌 Drag & Drop task ordering
+-  Search tasks
+-  Due dates
+-  Task categories
+-  Dark / Light mode
+-  Drag & Drop task ordering
 
 ---
 
-## 👩‍💻 Author
+##  Author
 
 **Fabiha Usman**
 
